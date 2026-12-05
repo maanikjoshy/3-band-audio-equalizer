@@ -152,6 +152,7 @@ A signal generator + oscilloscope sweep (20 Hz – 20 kHz) is a good way to veri
 ├── Images/
 │   ├── PCB_Top.png
 │   ├── PCB_Bottom.png
+│   ├── schematic.png
 │   └── 3D_View.png
 │
 ├── README.md
@@ -159,7 +160,7 @@ A signal generator + oscilloscope sweep (20 Hz – 20 kHz) is a good way to veri
 
 ## 🖼️ Schematic
 
-![Schematic](images/schematic.png)
+![Schematic](Images/schematic.png)
 
 ---
 
