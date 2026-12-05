@@ -138,13 +138,23 @@ A signal generator + oscilloscope sweep (20 Hz – 20 kHz) is a good way to veri
 ## 📁 Repository Structure
 
 ```
-.
+3-band-audio-equalizer/
+│
+├── EasyEDA_Project/
+│   └── Native project files
+│
+├── Gerber/
+│   └── Gerber fabrication files
+│
+├── BOM/
+│   └── Components.csv
+│
+├── Images/
+│   ├── PCB_Top.png
+│   ├── PCB_Bottom.png
+│   └── 3D_View.png
+│
 ├── README.md
-├── schematic/        # EasyEDA schematic files / PDF export
-├── pcb/              # PCB layout & Gerbers
-├── bom/              # Bill of materials
-└── images/           # Schematic screenshot
-```
 
 ---
 
