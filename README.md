@@ -155,8 +155,7 @@ A signal generator + oscilloscope sweep (20 Hz – 20 kHz) is a good way to veri
 │   └── 3D_View.png
 │
 ├── README.md
-
----
+```
 
 ## 🖼️ Schematic
 
