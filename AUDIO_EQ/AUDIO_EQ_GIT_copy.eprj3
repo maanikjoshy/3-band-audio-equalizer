@@ -1,0 +1,76 @@
+{
+  "name": "AUDIO_EQ_GIT_copy",
+  "owner_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "creator_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "created_at": "2026-12-05 23:19:32",
+  "updated_at": "2026-12-05 23:19:32",
+  "modifier_uuid": "0819f05c4eef4c71ace90d822a990e87",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "config": "{\"type\":\"DOCHEAD\",\"ticket\":2}||{\"docType\":\"BOARD\",\"client\":\"33e38d0721e6aa7a\",\"uuid\":\"af9786aab3349e5f\",\"updateTime\":1796491146148,\"version\":\"1796491146148\",\"editVersion\":\"4.1.126\",\"user\":{\"uuid\":\"0819f05c4eef4c71ace90d822a990e87\",\"nickname\":\"LCSC\",\"username\":\"LCSC\",\"avatar\":\"\"}}|\n{\"type\":\"META\",\"ticket\":1,\"id\":\"META\"}||{\"title\":\"Board1_1\",\"zIndex\":1}|\n{\"type\":\"DOCHEAD\",\"ticket\":368}||{\"docType\":\"CONFIG\",\"client\":\"33e38d0721e6aa7a\",\"uuid\":\"CONFIG\",\"updateTime\":1796491146148,\"version\":\"1796491146148\",\"editVersion\":\"4.1.126\",\"user\":{\"uuid\":\"0819f05c4eef4c71ace90d822a990e87\",\"nickname\":\"LCSC\",\"username\":\"LCSC\",\"avatar\":\"\"}}|\n{\"type\":\"META\",\"ticket\":369,\"id\":\"META\"}||{\"defaultSheet\":\"\"}",
+  "profile": {
+    "boards": {
+      "af9786aab3349e5f": {
+        "uuid": "af9786aab3349e5f",
+        "title": "Board1_1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "3a9b2a81cfa8bc60": {
+        "uuid": "3a9b2a81cfa8bc60",
+        "name": "Schematic1_1",
+        "board": "af9786aab3349e5f",
+        "version": "1796491146148",
+        "updateTime": 1796491146148
+      }
+    },
+    "sheets": {
+      "08b0187ada6867a7": {
+        "uuid": "08b0187ada6867a7",
+        "title": "P1",
+        "schematic_uuid": "3a9b2a81cfa8bc60",
+        "zIndex": 1,
+        "version": "1796491146148",
+        "updateTime": 1796491146148
+      }
+    },
+    "pcbs": {
+      "681e5b18f1f145b2b637a195be213a90": {
+        "uuid": "681e5b18f1f145b2b637a195be213a90",
+        "title": "PCB1_1",
+        "board": "af9786aab3349e5f",
+        "zIndex": null,
+        "parent_uuid": "",
+        "version": "1796492319288",
+        "updateTime": 1796492319288
+      }
+    },
+    "panels": {
+      "9e44315ddb2d9cf1": {
+        "uuid": "9e44315ddb2d9cf1",
+        "title": "Panel1_1",
+        "zIndex": null
+      },
+      "bf96b02b9492c836": {
+        "uuid": "bf96b02b9492c836",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": ""
+    }
+  }
+}
